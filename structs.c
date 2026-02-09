@@ -41,7 +41,7 @@ void person_print(struct Person *who)
     printf("\tWeight: %d\n", who->weight);
 }
 
-int main(int argc, char *argv[])
+int main(void)
 {
     struct Person *joe = Person_create("Joe Alex", 32, 140, 64);
     struct Person *frank = Person_create("Frank Blank", 20, 180, 72);
